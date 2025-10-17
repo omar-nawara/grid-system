@@ -1,0 +1,92 @@
+@media screen and (max-width: 550px) {
+    .container {  display: flex;
+        flex-direction: column;
+      }
+      .learn {
+        order: -10;
+      }
+      .iphone {
+        order: -9;
+      }
+      .keyboard {
+        order: -8;
+      }
+      .games {
+        order: -7;
+      }
+      .imac {
+        order: -6;
+      }
+      .twitter {
+        order: -5;
+      }
+      .ibad {
+        order: -4;
+      }
+      .disk {
+        order: -3;  
+      }
+
+      .container .imac .left .screen {
+        position: relative;
+        bottom: -5px;
+        left: -300%;
+        width: 300%;
+        max-width: none;
+        margin-top: 40px;
+    }
+      
+}
+
+
+
+
+@media screen and (min-width:550px) and (max-width: 991px)  {
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      columns: 2;
+    }
+
+    .learn {
+      order: -10;
+      width: 100%;
+    }
+
+    .iphone {
+      width: 100%;
+      order: -9;
+    }
+
+    .keyboard {
+      width: 50%;
+      order: -8;
+    }
+
+    .games {
+      width: 50%;
+      order: -7;
+    }
+
+    .imac {
+      width: 100%;
+      order: -6;
+    }
+
+    .container .imac .left .screen {
+      position: relative;
+      bottom: -5px;
+      left: -200%;
+      width: 300%;
+      max-width: none;
+      margin-top: 40px;
+  }
+
+  .twitter {
+    width: 50%;
+  }
+
+  .experience {
+    width: 50%;
+  }
+}
